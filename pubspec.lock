@@ -209,6 +209,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.8"
+  cucumber_expressions:
+    dependency: transitive
+    description:
+      name: cucumber_expressions
+      sha256: f53be4f092f74d6c807e16c0c7de7c96affc332d7e26ef6bf34e9c609d504357
+      url: "https://pub.dev"
+    source: hosted
+    version: "20.1.0"
+  cucumber_gherkin:
+    dependency: transitive
+    description:
+      name: cucumber_gherkin
+      sha256: b0f1a4f42e00721dfbc896412abe2ec74d2fb48580dbf057949097bd4633c9c3
+      url: "https://pub.dev"
+    source: hosted
+    version: "43.1.0"
+  cucumber_messages:
+    dependency: transitive
+    description:
+      name: cucumber_messages
+      sha256: "299990c60f60e9407be2bda45c123614a2200c5ba748597f31651511d9a9fba5"
+      url: "https://pub.dev"
+    source: hosted
+    version: "35.0.0"
   cupertino_ui:
     dependency: transitive
     description:
@@ -451,10 +475,10 @@ packages:
     dependency: "direct dev"
     description:
       name: gherkart
-      sha256: b53003cbf28f3b9da7c224cf97586c3e93313dd9f5ef27ccb104b505e2f36b8e
+      sha256: "327bb85d129f0782bc939410e518a6c8b7030d14c614efa37d0fd15298ebc162"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.1"
+    version: "0.3.2"
   glob:
     dependency: transitive
     description:
