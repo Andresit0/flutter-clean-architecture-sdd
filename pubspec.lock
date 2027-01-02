@@ -475,10 +475,10 @@ packages:
     dependency: "direct dev"
     description:
       name: gherkart
-      sha256: "327bb85d129f0782bc939410e518a6c8b7030d14c614efa37d0fd15298ebc162"
+      sha256: "4a79b19aea2f17c2344576588d3b0fac18818101465d5e82940bd2eaf41f58e2"
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.2"
+    version: "0.3.3"
   glob:
     dependency: transitive
     description:
